@@ -1,5 +1,7 @@
 
 # Social Network Recommendation System (Guided Project)
+People & Pages Recommendation System —  
+A pure Python implementation of social recommendations (mutual friends and shared interests).
 
 ## 📌 Project Overview
 This project is a **guided data science project** completed as part of  
