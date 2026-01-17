@@ -49,7 +49,7 @@ Each notebook is self-contained and heavily documented for clarity.
 ## 🚀 How to Run
 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/project-name
+git clone https://github.com/arnavkakkar/people-pages-recommendation-python.git
 ```
 2. Open Jupyter Notebook
 
